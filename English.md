@@ -83,12 +83,12 @@ You can replace any platform in Rich Presence U to use your own custom icons and
 	```ini
 	[CLIENT_0]
 
-	ID = "012345678987654321"			# Client id of your Discord application.
+	ID = "012345678987654321"		# Client id of your Discord application.
 
-	T_000 = "%CUSTOM%"					# 1st title's entry, this one is a special parameter.
+	T_000 = "%CUSTOM%"			# 1st title's entry, this one is a special parameter.
 	T_001 = "Super Brothers. 256"		# 2nd title's entry.
 	T_002 = "The Game: Remastered DX"	# 3rd title's entry.
-	T_... = "..."						# Etc...
+	T_... = "..."				# Etc...
 	```
 	> **Note:** If you keep the ``%CUSTOM%`` parameter it will force the details bar to be used as a title, but it can be set to a predefined title like any other entry
 
