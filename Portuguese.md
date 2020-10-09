@@ -81,12 +81,12 @@ Você pode substituir qualquer plataforma do Rich Presence U para usar seus pró
 	```ini
 	[CLIENT_0]
 
-	ID = "012345678987654321"			# Client id do seu aplicativo Discord.
+	ID = "012345678987654321"		# Client id do seu aplicativo Discord.
 
-	T_000 = "%CUSTOM%"					# Entrada do 1º título, esse é um parâmetro especial.
-	T_001 = "Super Brothers. 256"		# Entrada do 2º título
-	T_002 = "The Game: Remastered DX"	# Entrada do 3º título
-	T_... = "..."						# Etc...
+	T_000 = "%CUSTOM%"			# Entrada do 1º título, esse é um parâmetro especial.
+	T_001 = "Super Brothers. 256"		# Entrada do 2º título.
+	T_002 = "The Game: Remastered DX"	# Entrada do 3º título.
+	T_... = "..."				# Etc...
 	```
 	> **Obs.:** Se você manter o parâmetro ``%CUSTOM%`` ele forçara que a barra de detalhes seja utilizada como um título, mas pode ser definida como um título predefinido assim como qualquer outra entrada.
 
