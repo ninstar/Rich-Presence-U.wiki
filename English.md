@@ -6,13 +6,13 @@
 1. [User Guide](#user-guide)  
 1.1 [Additional Features](#additional-features)  
 1.2 [Troubleshooting](#troubleshooting)  
-3. [Developer Guide](#developer-guide)  
+2. [Developer Guide](#developer-guide)  
 2.1 [Compiling](#compiling)  
 2.2 [Overrides](#overrides)  
 
 # User Guide
 
-*This session is made to be consulted by any user.*
+*This section is made to be consulted by any user.*
 
 ## Additional Features
 
@@ -36,7 +36,6 @@ The following steps can avoid/solve common problems regarding to the overall fun
 + Avoid storing the application and its files in directories with special characters in their names (E.g.: ``â,Ñ,ç,&.``). If you are still having trouble when starting the application, try moving it to the main drive, usually ``C\``.
 
 + If the application seems to go into infinite loads or is unable to connnect to the internet, it is likely that your system may be preventing the application from using certain features over the network, check your antivirus and firewall settings.
-
 
 ### Specific solutions
 
