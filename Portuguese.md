@@ -5,7 +5,7 @@
 1. [Guia do Usuário](#guia-do-usuário)  
 1.1 [Recursos Adicionais](#recursos-adicionais)  
 1.2 [Solução de Problemas](#solução-de-problemas)  
-3. [Guia do Desenvolvedor](#guia-do-desenvolvedor)  
+2. [Guia do Desenvolvedor](#guia-do-desenvolvedor)  
 2.1 [Compilando](#compilando)  
 2.2 [Overrides](#overrides)  
 
@@ -32,7 +32,7 @@ Os seguintes passos podem evitar/resolver problemas comuns relacionados ao funci
 
 + Vá até o arquivo ``.zip`` que você baixou contendo o aplicativo, clique com botão direito do mouse sobre o arquivo e vá em ``Propriedades``, marque a caixa ``Desbloquear`` e clique no botão **aplicar**, extraia o aplicativo novamente e então o execute como **administrador** se possível. Isso pode resolver problemas relacionadas a permissões.
 
-+ Evite armazenar o aplicativo e seus arquivos em diretórios com caracteres especiais (Ex.: ``â,Ñ,ç,&.``). Se você ainda estiver tendo algum problema com inicialização do aplicativo, tente move-lo para o drive principal, geralmente ``C\``.
++ Evite armazenar o aplicativo e seus arquivos em diretórios com caracteres especiais (Ex.: ``â,Ñ,ç,&.``). Se você ainda estiver tendo algum problema com a inicialização do aplicativo, tente move-lo para o drive principal, geralmente ``C\``.
 
 + Se o aplicativo parece entrar em carregamentos infinitos ou não conseguir se conectar à internet, é provável que o seu sistema esteja impedindo o aplicativo de usar certos recursos de rede, verifique as configurações de antivírus e do firewall.
 
@@ -50,7 +50,7 @@ Os seguintes passos podem evitar/resolver problemas comuns relacionados ao funci
 
 ## Compilando
 
-Para compilar a interface gráfica, você precisará de:
+Para compilar a interface gráfica você precisará de:
 
 - *GameMaker Studio 2 - Runtime v2.3.0.401*.
 	1. Baixe o repositório.
@@ -90,7 +90,7 @@ Você pode substituir qualquer plataforma do Rich Presence U para usar seus pró
 	```
 	> **Obs.:** Se você manter o parâmetro ``%CUSTOM%`` ele forçara que a barra de detalhes seja utilizada como um título, mas pode ser definida como um título predefinido assim como qualquer outra entrada.
 
-	Aqui está o [diretório padrão](https://github.com/MarioSilvaGH/Rich-Presence-U/tree/master/Assets/WiiU) com os ícones e arquivo de banco de dados padrão para o cliente Wii U, você pode usá-lo como um modelo.
+	Aqui está o [diretório padrão](https://github.com/ninstar/Rich-Presence-U/tree/master/Assets/WiiU) com os ícones e arquivo de banco de dados padrão para o cliente Wii U, você pode usá-lo como um modelo.
 
 2. Envie seus arquivos em um host ou repositório, de preferência um do qual qualquer pessoa possa ter permissão para baixar arquivos (se você estiver planejando compartilhar esta modificação com outras pessoas).
 
