@@ -91,7 +91,7 @@ You can replace any platform in Rich Presence U to use your own custom icons and
 	```
 	> **Note:** If you keep the ``%CUSTOM%`` parameter it will force the details bar to be used as a title, but it can be set to a predefined title like any other entry
 
-	Here's the [default directory](https://github.com/MarioSilvaGH/Rich-Presence-U/tree/master/Assets/WiiU) with the default icons and database file for the Wii U client, you can use it as a template.
+	Here's the [default directory](https://github.com/ninstar/Rich-Presence-U/tree/master/Assets/WiiU) with the default icons and database file for the Wii U client, you can use it as a template.
 
 2. Upload your files into a host or repository, preferably one that anyone can have permission to download files from (if you are planning to share this modification with other people).
 
