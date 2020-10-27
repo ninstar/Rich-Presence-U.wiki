@@ -29,7 +29,7 @@ You can change the content of predefined details (*Single Player, Multiplayer,* 
 
 ### General solutions
 
-The following steps can avoid/solve common problems regarding to the overall functionality of the application:
+The following steps can avoid/solve common problems regarding the overall functionality of the application:
 
 + Go to the ``.zip`` file you downloaded containing the application, right-click on it and go to ``Properties``, check the ``Unblock`` box and click on the **apply** button, extract the application again and then, if possible, run it as **administrator**. This can solve problems regarding permissions.
 
@@ -53,7 +53,7 @@ The following steps can avoid/solve common problems regarding to the overall fun
 
 In order to compile the graphical user interface you will need:
 
-- *GameMaker Studio 2 - Runtime v2.3.0.401*.
+- *GameMaker Studio 2 - Runtime v23.1.1.212*.
 	1. Download the repository.
 	2. Open ``/Project/RPC_U.yyp`` as a project.
 	3. Go into **Build** > **Create Executable**.
