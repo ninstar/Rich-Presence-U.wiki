@@ -52,7 +52,7 @@ Os seguintes passos podem evitar/resolver problemas comuns relacionados ao funci
 
 Para compilar a interface gráfica você precisará de:
 
-- *GameMaker Studio 2 - Runtime v2.3.0.401*.
+- *GameMaker Studio 2 - Runtime v23.1.1.212*.
 	1. Baixe o repositório.
 	2. Abra ``/Project/RPC_U.yyp`` como um projeto.
 	3. Vá para **Build** > **Create Executable**.
