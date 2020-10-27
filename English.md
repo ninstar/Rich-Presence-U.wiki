@@ -43,7 +43,7 @@ The following steps can avoid/solve common problems regarding the overall functi
 > Right click on the Rich Presence U icon visible in the taskbar and then select **maximize**, the window should appear on your main display again.
 
 • **I updated Rich Presence U, but the app is crashing when I try to start it.**
-> Close Rich Presence U, open you file explorer, in the address bar type: ``%localappdata%\RPC_U``, go to that directory and  delete all existing files, then open Rich Presence U again. 
+> Close the application, open you file explorer, in the address bar type: ``%localappdata%\RPC_U``, go to this directory and delete all existing files, then open Rich Presence U again. 
 
 # Developer Guide
 
