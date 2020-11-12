@@ -95,7 +95,7 @@ You can replace any platform in Rich Presence U to use your own custom icons and
 
 2. Upload your files into a host or repository, preferably one that anyone can have permission to download files from (if you are planning to share this modification with other people).
 
-3. Go to [https://discord.com/developers](https://discord.com/developers/), create a new application (if you don't have one), go to rich presence tab and upload all your icons there (incluinding ``fc.png``) following the same exact same numbered file names as the files in your host.
+3. Go to [https://discord.com/developers](https://discord.com/developers/), create a new application (if you don't have one), go to rich presence tab and upload all your icons there (incluinding ``fc.png``) following the exact same numbered file names as the files in your host.
 
 4. Copy the **client id** of your Discord application, go back to 
 ``client.ini`` and paste it in the ``ID`` field.
