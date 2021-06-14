@@ -1,4 +1,4 @@
-<img alt="Card" src="https://i.imgur.com/iodPtfQ.png" width="100%">
+<img alt="Card" src="https://i.imgur.com/IrMJGcd.png" width="100%">
 
 ## Manuals
 
