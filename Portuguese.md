@@ -3,8 +3,7 @@
 **Rich Presence U • Manual**
 
 1. [Guia do Usuário](#guia-do-usuário)  
-1.1 [Recursos Adicionais](#recursos-adicionais)  
-1.2 [Solução de Problemas](#solução-de-problemas)  
+1.1 [Solução de Problemas](#solução-de-problemas)  
 2. [Guia do Desenvolvedor](#guia-do-desenvolvedor)  
 2.1 [Compilando](#compilando)  
 2.2 [Overrides](#overrides)  
@@ -12,17 +11,6 @@
 # Guia do Usuário
 
 *Esta seção foi feita para ser consultada por qualquer usuário.*
-
-## Recursos Adicionais
-
-### Temas
-
-Você pode alternar entre tema **claro** e **escuro** ao clicar no ícone 🔆 no canto esquerdo-superior da interface.
-
-### Detalhes predefinidos
-
-Você pode alterar o conteúdo dos detalhes predefinidos (*Single Player, Multiplayer,* etc.) ao editar o arquivo ``details.txt``.
-> Você pode ter **até 9** detalhes predefinidos.
 
 ##  Solução de Problemas
 
@@ -42,7 +30,10 @@ Os seguintes passos podem evitar/resolver problemas comuns relacionados ao funci
 > Clique com o botão direito do mouse no ícone do Rich Presence U visível na barra de tarefas e selecione **maximizar**, a janela deve aparecer na sua tela principal novamente.
 
 • **Atualizei o Rich Presence U, mas o aplicativo está fechando / travando quando tento iniciá-lo.**
-> Feche o Rich Presence U, abra seu explorador de arquivos, na barra de endereço digite: ``%localappdata%\RPC_U``, vá para esse diretório e exclua todos os arquivos existentes, então abra o Rich Presence U novamente.
+> Feche o Rich Presence U, abra seu explorador de arquivos, na barra de endereço digite: ``%appdata%\RichPresenceU``, vá para esse diretório e exclua todos os arquivos existentes, então abra o Rich Presence U novamente.
+
+• **Meu perfil do Discord não aparece no aplicativo e não consigo definir meu status.**
+> Se estiver demorando muito ou uma mensagem de erro aparecer, clique no ícone no canto superior esquerdo para tentar uma reconexão manual. Se isso não funcionar, feche o aplicativo e aguarde alguns minutos antes de tentar novamente.
 
 # Guia do Desenvolvedor
 
@@ -52,9 +43,9 @@ Os seguintes passos podem evitar/resolver problemas comuns relacionados ao funci
 
 Para compilar a interface gráfica você precisará de:
 
-- *GameMaker Studio 2 - Runtime v23.1.1.212*.
+- *GameMaker Studio 2 - Runtime v2.3.3.432*.
 	1. Baixe o repositório.
-	2. Abra ``/Project/RPC_U.yyp`` como um projeto.
+	2. Abra ``/Project/RichPresenceU.yyp`` como um projeto.
 	3. Vá para **Build** > **Create Executable**.
 
 >  Para obter informações sobre como rich presence funciona e como usar seus recursos, consulte a [documentação oficial](https://discord.com/developers/docs/rich-presence/how-to) fornecida pelo Discord.
@@ -63,47 +54,10 @@ Para compilar a interface gráfica você precisará de:
 
 ### Redirecionamento de client
 
-Você pode substituir qualquer plataforma do Rich Presence U para usar seus próprios ícones e títulos personalizados sem a necessidade de compilar o código-fonte novamente. O exemplo a seguir demonstrará como substituir o client do Wii U.
+Você pode redirecionar a base de dados padrão substituindo o primeiro link no `` database.ini`` pelo seu próprio.
 
-1. Configurando seus arquivos.
+O link da sua base de dados deve apontar para um arquivo estruturado [como este](https://github.com/ninstar/Rich-Presence-U/blob/master/DATABASE.cfg).
 
-	O **diretório** para a plataforma que você está substituindo deve ser estruturado desta forma:
-	```
-	client.ini			A base de dados do client.
-	fc.png				Ícone para tooltip de friend code.
-	000.png				Ícone do 1º título.
-	001.png				Ícone do 2º título.
-	002.png				Ícone do 3º título.
-	...png				Etc...
-	```
+> Esse arquivo contém todas as referências a arquivos .csv com **títulos** para todas as regiões e os **client** ids dos aplicativos onde os ícones estão hospedados.
 
-	E o ** arquivo de banco de dados ** (``client.ini``) deve ser estruturado desta forma:
-	```ini
-	[CLIENT_0]
-
-	ID = "012345678987654321"		# Client id do seu aplicativo Discord.
-
-	T_000 = "%CUSTOM%"			# Entrada do 1º título, esse é um parâmetro especial.
-	T_001 = "Super Brothers. 256"		# Entrada do 2º título.
-	T_002 = "The Game: Remastered DX"	# Entrada do 3º título.
-	T_... = "..."				# Etc...
-	```
-	> **Obs.:** Se você manter o parâmetro ``%CUSTOM%`` ele forçara que a barra de detalhes seja utilizada como um título, mas pode ser definida como um título predefinido assim como qualquer outra entrada.
-
-	Aqui está o [diretório padrão](https://github.com/ninstar/Rich-Presence-U/tree/master/Assets/WiiU) com os ícones e arquivo de banco de dados padrão para o cliente Wii U, você pode usá-lo como um modelo.
-
-2. Envie seus arquivos em um host ou repositório, de preferência um do qual qualquer pessoa possa ter permissão para baixar arquivos (se você estiver planejando compartilhar esta modificação com outras pessoas).
-
-3. Vá para [https://discord.com/developers](https://discord.com/developers/), crie um novo aplicativo (se não houver um), vá para a aba de rich presence e envie todos os seus ícones lá (incluindo ``fc.png``) seguindo exatamente os mesmos nomes de arquivo numerados que os arquivos em seu host.
-
-4. Copie o **client id** do seu aplicativo Discord, volte para
-``client.ini`` e cole-o no campo ``ID``.
-
-5. Crie um novo arquivo nomeado ``NETWORK.cfg`` no mesmo diretório do aplicativo com o seguinte conteúdo:
-	```ini
-	[URLS]
-	wiiu = "X"
-	```
-	> **X** é onde vai a URL do diretório que contém os ícones e o arquivo de banco de dados em seu host.
-
-6. Abra o Rich Presence U e selecione a plataforma que você substituiu com o redirecionamento personalizado.
+Para obter informações sobre como o banco de dados é configurado, consulte [Rich-Presence-U-DB] (https://github.com/ninstar/Rich-Presence-U-DB).
