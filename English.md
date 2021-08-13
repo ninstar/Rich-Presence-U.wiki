@@ -2,108 +2,62 @@
 
 **Rich Presence U • Manual**
 
-1. [User Guide](#user-guide)  
-1.1 [Additional Features](#additional-features)  
-1.2 [Troubleshooting](#troubleshooting)  
-2. [Developer Guide](#developer-guide)  
-2.1 [Compiling](#compiling)  
+1. [Guia do Usuário](#guia-do-usuário)  
+1.1 [Solução de Problemas](#solução-de-problemas)  
+2. [Guia do Desenvolvedor](#guia-do-desenvolvedor)  
+2.1 [Compilando](#compilando)  
 2.2 [Overrides](#overrides)  
 
-# User Guide
+# Guia do Usuário
 
-*This section is made to be consulted by any user.*
+*Esta seção foi feita para ser consultada por qualquer usuário.*
 
-## Additional Features
+##  Solução de Problemas
 
-### Themes
+### **Soluções gerais** 
 
-You can switch between **light** and **dark** theme by clicking on the 🔆 icon in the upper-left corner of the interface.
+Os seguintes passos podem evitar/resolver problemas comuns relacionados ao funcionamento geral do jogo:
 
-### Predefined details
++ Vá até o arquivo ``.zip`` que você baixou contendo o aplicativo, clique com botão direito do mouse sobre o arquivo e vá em ``Propriedades``, marque a caixa ``Desbloquear`` e clique no botão **aplicar**, extraia o aplicativo novamente e então o execute como **administrador** se possível. Isso pode resolver problemas relacionadas a permissões.
 
-You can change the content of predefined details (*Single Player, Multiplayer,* etc.) by editing the ``details.txt``.
-> You can have **up to 9** predefined details.
++ Evite armazenar o aplicativo e seus arquivos em diretórios com caracteres especiais (Ex.: ``â,Ñ,ç,&.``). Se você ainda estiver tendo algum problema com a inicialização do aplicativo, tente move-lo para o drive principal, geralmente ``C\``.
 
-##  Troubleshooting
++ Se o aplicativo parece entrar em carregamentos infinitos ou não conseguir se conectar à internet, é provável que o seu sistema esteja impedindo o aplicativo de usar certos recursos de rede, verifique as configurações de antivírus e do firewall.
 
-### General solutions
+### Soluções específicas
 
-The following steps can avoid/solve common problems regarding the overall functionality of the application:
+• **O aplicativo está aberto na barra de tarefas, mas a janela não aparece.**
+> Clique com o botão direito do mouse no ícone do Rich Presence U visível na barra de tarefas e selecione **maximizar**, a janela deve aparecer na sua tela principal novamente.
 
-+ Go to the ``.zip`` file you downloaded containing the application, right-click on it and go to ``Properties``, check the ``Unblock`` box and click on the **apply** button, extract the application again and then, if possible, run it as **administrator**. This can solve problems regarding permissions.
+• **Atualizei o Rich Presence U, mas o aplicativo está fechando / travando quando tento iniciá-lo.**
+> Feche o Rich Presence U, abra seu explorador de arquivos, na barra de endereço digite: ``%appdata%\RichPresenceU``, vá para esse diretório e exclua todos os arquivos existentes, então abra o Rich Presence U novamente.
 
-+ Avoid storing the application and its files in directories with special characters in their names (E.g.: ``â,Ñ,ç,&.``). If you are still having trouble when starting the application, try moving it to the main drive, usually ``C\``.
+• **Meu perfil do Discord não aparece no aplicativo e não consigo definir meu status.**
+> Se estiver demorando muito ou uma mensagem de erro aparecer, clique no ícone no canto superior esquerdo para tentar uma reconexão manual. Se isso não funcionar, feche o aplicativo e aguarde alguns minutos antes de tentar novamente.
 
-+ If the application seems to go into infinite loads or is unable to connnect to the internet, it is likely that your system may be preventing the application from using certain features over the network, check your antivirus and firewall settings.
+# Guia do Desenvolvedor
 
-### Specific solutions
+*Esta seção foi feita especificamente para desenvolvedores e pessoas interessadas em modificar o jogo.*
 
-• **The application is open on the taskbar, but the window does not appear.**
-> Right click on the Rich Presence U icon visible in the taskbar and then select **maximize**, the window should appear on your main display again.
+## Compilando
 
-• **I updated Rich Presence U, but the app is crashing when I try to start it.**
-> Close the application, open you file explorer, in the address bar type: ``%localappdata%\RPC_U``, go to this directory and delete all existing files, then open Rich Presence U again. 
+Para compilar a interface gráfica você precisará de:
 
-# Developer Guide
+- *GameMaker Studio 2 - Runtime v2.3.3.432*.
+	1. Baixe o repositório.
+	2. Abra ``/Project/RichPresenceU.yyp`` como um projeto.
+	3. Vá para **Build** > **Create Executable**.
 
-*This section is made specifically for developers and people who are interested in modifying the application.*
-
-## Compiling
-
-In order to compile the graphical user interface you will need:
-
-- *GameMaker Studio 2 - Runtime v23.1.1.212*.
-	1. Download the repository.
-	2. Open ``/Project/RPC_U.yyp`` as a project.
-	3. Go into **Build** > **Create Executable**.
-
->  For information on how rich presence works and how to use its features, see the official [documentation](https://discord.com/developers/docs/rich-presence/how-to) provided by Discord.
+>  Para obter informações sobre como rich presence funciona e como usar seus recursos, consulte a [documentação oficial](https://discord.com/developers/docs/rich-presence/how-to) fornecida pelo Discord.
 
 ## Overrides
 
-### Client redirection
+### Redirecionamento de client
 
-You can replace any platform in Rich Presence U to use your own custom icons and titles without the need of compiling the source code again. The following example will demonstrate how to replace the Wii U client.
+Você pode redirecionar a base de dados padrão substituindo o primeiro link no `` database.ini`` pelo seu próprio.
 
-1. Set up your files.
+O link da sua base de dados deve apontar para um arquivo estruturado [como este](https://github.com/ninstar/Rich-Presence-U/blob/master/DATABASE.cfg).
 
-	The **directory** for the platform that you are replacing must be structured in this way:
-	```
-	client.ini			The client database.
-	fc.png				Icon for friend code tooltip.
-	000.png				1st title's icon.
-	001.png				2nd title's icon.
-	002.png				3rd title's icon.
-	...png				Etc...
-	```
+> Esse arquivo contém todas as referências a arquivos .csv com **títulos** para todas as regiões e os **client** ids dos aplicativos onde os ícones estão hospedados.
 
-	And the **database file** (``client.ini``) must be structured in this way:
-	```ini
-	[CLIENT_0]
-
-	ID = "012345678987654321"		# Client id of your Discord application.
-
-	T_000 = "%CUSTOM%"			# 1st title's entry, this one is a special parameter.
-	T_001 = "Super Brothers. 256"		# 2nd title's entry.
-	T_002 = "The Game: Remastered DX"	# 3rd title's entry.
-	T_... = "..."				# Etc...
-	```
-	> **Note:** If you keep the ``%CUSTOM%`` parameter it will force the details bar to be used as a title, but it can be set to a predefined title like any other entry
-
-	Here's the [default directory](https://github.com/ninstar/Rich-Presence-U/tree/master/Assets/WiiU) with the default icons and database file for the Wii U client, you can use it as a template.
-
-2. Upload your files into a host or repository, preferably one that anyone can have permission to download files from (if you are planning to share this modification with other people).
-
-3. Go to [https://discord.com/developers](https://discord.com/developers/), create a new application (if you don't have one), go to rich presence tab and upload all your icons there (incluinding ``fc.png``) following the exact same numbered file names as the files in your host.
-
-4. Copy the **client id** of your Discord application, go back to 
-``client.ini`` and paste it in the ``ID`` field.
-
-5. Create a new file named ``NETWORK.cfg`` in the same directory as the application with the following content:
-	```ini
-	[URLS]
-	wiiu = "X"
-	```
-	> **X** is where the URL of the directory containing the icons and the database file in your host goes.
-
-6. Open Rich Presence U and select the platform that you replaced with custom redirection.
+Para obter informações sobre como o banco de dados é configurado, consulte [Rich-Presence-U-DB] (https://github.com/ninstar/Rich-Presence-U-DB).
