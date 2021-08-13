@@ -2,62 +2,62 @@
 
 **Rich Presence U • Manual**
 
-1. [Guia do Usuário](#guia-do-usuário)  
-1.1 [Solução de Problemas](#solução-de-problemas)  
-2. [Guia do Desenvolvedor](#guia-do-desenvolvedor)  
-2.1 [Compilando](#compilando)  
+1. [User Guide](#user-guide)  
+1.1 [Troubleshooting](#troubleshooting)  
+2. [Developer Guide](#developer-guide)  
+2.1 [Compiling](#compiling)  
 2.2 [Overrides](#overrides)  
 
-# Guia do Usuário
+# User Guide
 
-*Esta seção foi feita para ser consultada por qualquer usuário.*
+*This section is made to be consulted by any user.*
 
-##  Solução de Problemas
+##  Troubleshooting
 
-### **Soluções gerais** 
+### General solutions
 
-Os seguintes passos podem evitar/resolver problemas comuns relacionados ao funcionamento geral do jogo:
+The following steps can avoid/solve common problems regarding the overall functionality of the application:
 
-+ Vá até o arquivo ``.zip`` que você baixou contendo o aplicativo, clique com botão direito do mouse sobre o arquivo e vá em ``Propriedades``, marque a caixa ``Desbloquear`` e clique no botão **aplicar**, extraia o aplicativo novamente e então o execute como **administrador** se possível. Isso pode resolver problemas relacionadas a permissões.
++ Go to the ``.zip`` file you downloaded containing the application, right-click on it and go to ``Properties``, check the ``Unblock`` box and click on the **apply** button, extract the application again and then, if possible, run it as **administrator**. This can solve problems regarding permissions.
 
-+ Evite armazenar o aplicativo e seus arquivos em diretórios com caracteres especiais (Ex.: ``â,Ñ,ç,&.``). Se você ainda estiver tendo algum problema com a inicialização do aplicativo, tente move-lo para o drive principal, geralmente ``C\``.
++ Avoid storing the application and its files in directories with special characters in their names (E.g.: ``â,Ñ,ç,&.``). If you are still having trouble when starting the application, try moving it to the main drive, usually ``C\``.
 
-+ Se o aplicativo parece entrar em carregamentos infinitos ou não conseguir se conectar à internet, é provável que o seu sistema esteja impedindo o aplicativo de usar certos recursos de rede, verifique as configurações de antivírus e do firewall.
++ If the application seems to be stuck loading for too long or is unable to connnect to the internet, it is likely that your system may be preventing the application from using certain features over the network, check your antivirus and firewall settings.
 
-### Soluções específicas
+### Specific solutions
 
-• **O aplicativo está aberto na barra de tarefas, mas a janela não aparece.**
-> Clique com o botão direito do mouse no ícone do Rich Presence U visível na barra de tarefas e selecione **maximizar**, a janela deve aparecer na sua tela principal novamente.
+• **The application is open on the taskbar, but the window does not appear.**
+> Right click on the Rich Presence U icon visible in the taskbar and then select **maximize**, the window should appear on your main display again.
 
-• **Atualizei o Rich Presence U, mas o aplicativo está fechando / travando quando tento iniciá-lo.**
-> Feche o Rich Presence U, abra seu explorador de arquivos, na barra de endereço digite: ``%appdata%\RichPresenceU``, vá para esse diretório e exclua todos os arquivos existentes, então abra o Rich Presence U novamente.
+• **I updated Rich Presence U, but the app is crashing when I try to start it.**
+> Close the application, open you file explorer, in the address bar type: ``%appdata%\RichPresenceU``, go to this directory and delete all existing files, then open Rich Presence U again. 
 
-• **Meu perfil do Discord não aparece no aplicativo e não consigo definir meu status.**
-> Se estiver demorando muito ou uma mensagem de erro aparecer, clique no ícone no canto superior esquerdo para tentar uma reconexão manual. Se isso não funcionar, feche o aplicativo e aguarde alguns minutos antes de tentar novamente.
+• **My Discord profile doesn't show up in the application and I am unable to set my status.**
+> If it is taking too long or a error message appears, click the icon in the upper left corner to try a manual recconection. If that doesn't work, close the application and wait a few minutes before trying again.
 
-# Guia do Desenvolvedor
+# Developer Guide
 
-*Esta seção foi feita especificamente para desenvolvedores e pessoas interessadas em modificar o jogo.*
+*This section is made specifically for developers and people who are interested in modifying the application.*
 
-## Compilando
+## Compiling
 
-Para compilar a interface gráfica você precisará de:
+In order to compile the graphical user interface you will need:
 
 - *GameMaker Studio 2 - Runtime v2.3.3.432*.
-	1. Baixe o repositório.
-	2. Abra ``/Project/RichPresenceU.yyp`` como um projeto.
-	3. Vá para **Build** > **Create Executable**.
+	1. Download the repository.
+	2. Open ``/Project/RichPresenceU.yyp`` as a project.
+	3. Go into **Build** > **Create Executable**.
 
->  Para obter informações sobre como rich presence funciona e como usar seus recursos, consulte a [documentação oficial](https://discord.com/developers/docs/rich-presence/how-to) fornecida pelo Discord.
+>  For information on how rich presence works and how to use its features, see the official [documentation](https://discord.com/developers/docs/rich-presence/how-to) provided by Discord.
 
 ## Overrides
 
-### Redirecionamento de client
+### Database redirection
 
-Você pode redirecionar a base de dados padrão substituindo o primeiro link no `` database.ini`` pelo seu próprio.
+You can redirect the default database by replacing the first link in the ``database.ini`` with your own.
 
-O link da sua base de dados deve apontar para um arquivo estruturado [como este](https://github.com/ninstar/Rich-Presence-U/blob/master/DATABASE.cfg).
+Your database link should point to a file structured [like this one](https://github.com/ninstar/Rich-Presence-U/blob/master/DATABASE.cfg).
 
-> Esse arquivo contém todas as referências a arquivos .csv com **títulos** para todas as regiões e os **client** ids dos aplicativos onde os ícones estão hospedados.
+> This file contains all references to .csv files with **titles** for all regions and the **client** ids of the applications where icons are hosted.
 
-Para obter informações sobre como o banco de dados é configurado, consulte [Rich-Presence-U-DB] (https://github.com/ninstar/Rich-Presence-U-DB).
+For information on how the database is set, see [Rich-Presence-U-DB](https://github.com/ninstar/Rich-Presence-U-DB).
