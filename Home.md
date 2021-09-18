@@ -6,7 +6,7 @@ Select which language you want to read the manual:
 
 - [**English**](https://github.com/ninstar/Rich-Presence-U/wiki/English)  
 - [**Português**](https://github.com/ninstar/Rich-Presence-U/wiki/Portuguese)
-- [**русский**](https://github.com/ninstar/Rich-Presence-U/wiki/Russian) [v0.6]
+- [**русский**](https://github.com/ninstar/Rich-Presence-U/wiki/Russian)
 ## Translation Credits
 
 - Nin★ - ``English, Portuguese``
