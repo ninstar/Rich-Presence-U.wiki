@@ -54,7 +54,7 @@ Para compilar a interface gráfica você precisará de:
 
 ### Redirecionamento de client
 
-Você pode redirecionar a base de dados padrão substituindo o primeiro link no `` database.ini`` pelo seu próprio.
+Você pode redirecionar a base de dados padrão substituindo o primeiro link no `database.ini`` pelo seu próprio.
 
 O link da sua base de dados deve apontar para um arquivo estruturado [como este](https://github.com/ninstar/Rich-Presence-U/blob/master/DATABASE.cfg).
 
