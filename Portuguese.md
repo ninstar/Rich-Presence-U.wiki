@@ -60,4 +60,4 @@ O link da sua base de dados deve apontar para um arquivo estruturado [como este]
 
 > Esse arquivo contém todas as referências a arquivos .csv com **títulos** para todas as regiões e os **client** ids dos aplicativos onde os ícones estão hospedados.
 
-Para obter informações sobre como o banco de dados é configurado, consulte [Rich-Presence-U-DB] (https://github.com/ninstar/Rich-Presence-U-DB).
+Para obter informações sobre como o banco de dados é configurado, consulte [Rich-Presence-U-DB](https://github.com/ninstar/Rich-Presence-U-DB).
