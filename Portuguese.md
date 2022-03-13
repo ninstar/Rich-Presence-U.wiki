@@ -1,4 +1,4 @@
-<img alt="Card" src="https://i.imgur.com/IrMJGcd.png" width="100%">
+<img alt="Banner" src="https://i.imgur.com/7aBxqih.png" width="100%">
 
 **Rich Presence U • Manual**
 
